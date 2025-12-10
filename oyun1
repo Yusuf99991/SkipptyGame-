@@ -1,0 +1,17 @@
+10
+A A B D A C A A C D 
+B B E A C C C C A D 
+D D . . C E B A D E 
+D C . . C E B C A B 
+C C E C E . A C A C 
+A D E B . . C C D A 
+B B D C A B E B E E 
+D A C D B D A D B E 
+B C B A D C C B D C 
+C C A E C C D D E B 
+2 1
+0 1 0 0 1 0 1 0 0 0 
+2
+4 2 4 4 1 D 
+2 2 4 2 1 A 
+2 3 4 3 1 C 
